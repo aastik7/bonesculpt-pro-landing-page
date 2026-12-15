@@ -26,7 +26,7 @@ The deployable directory is `dist/`. Its HTML, CSS and JavaScript are the source
 
 Use near-black `#101218`, orange `#ff6b2b` purchase panels, cyan `#5ee8ed` feature fields and lime `#d5ff59` badges/checks. Keep the existing authentic media. No gradients, decorative blobs or repeated feature-card grid.
 
-The hero shows the original wide `hero.mp4`, a prominent **$14.99 PRO regular price (USD)**, and **Get BoneSculpt PRO**. Standard's regular price is **$4.99 USD**. These are verified regular/list prices, not live sale prices. Link to **Current offers on Superhive** instead of hardcoding discounts. Primary purchase links use `target="_top"` and the verified PRO variant and native seat controls:
+The hero shows the original wide `hero.mp4`, a prominent **$17.99 PRO regular price (USD)**, and **Get BoneSculpt PRO**. Standard's regular price is **$5.99 USD**. These regular/list prices were verified against the official Superhive creator API on December 15, 2026. Link to **Current offers on Superhive** instead of hardcoding temporary discounts. Primary purchase links use `target="_top"` and the verified PRO variant and native seat controls:
 
 https://superhivemarket.com/products/bonesculptpro?variant=23625#cart_item_quantity_266012
 
